@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/splash_mark_vector">
+    <target android:name="cell_0_0" android:animation="@animator/splash_left_0" />
+    <target android:name="cell_1_0" android:animation="@animator/splash_right_3" />
+    <target android:name="cell_2_0" android:animation="@animator/splash_left_0" />
+    <target android:name="cell_3_0" android:animation="@animator/splash_right_3" />
+    <target android:name="cell_4_0" android:animation="@animator/splash_left_0" />
+    <target android:name="cell_5_0" android:animation="@animator/splash_right_3" />
+    <target android:name="cell_6_0" android:animation="@animator/splash_left_0" />
+    <target android:name="cell_7_0" android:animation="@animator/splash_right_3" />
+    <target android:name="cell_8_0" android:animation="@animator/splash_left_0" />
+    <target android:name="cell_9_0" android:animation="@animator/splash_right_3" />
+    <target android:name="cell_0_1" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_1_1" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_2_1" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_3_1" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_4_1" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_5_1" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_6_1" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_7_1" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_8_1" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_9_1" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_3_4" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_4_4" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_5_4" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_6_4" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_7_4" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_8_4" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_9_4" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_10_4" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_11_4" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_12_4" android:animation="@animator/splash_left_2" />
+    <target android:name="cell_13_4" android:animation="@animator/splash_right_5" />
+    <target android:name="cell_3_5" android:animation="@animator/splash_left_4" />
+    <target android:name="cell_4_5" android:animation="@animator/splash_right_1" />
+    <target android:name="cell_5_5" android:animation="@animator/splash_left_4" />
+    <target android:name="cell_6_5" android:animation="@animator/splash_right_1" />
+    <target android:name="cell_7_5" android:animation="@animator/splash_left_4" />
+    <target android:name="cell_8_5" android:animation="@animator/splash_right_1" />
+    <target android:name="cell_9_5" android:animation="@animator/splash_left_4" />
+    <target android:name="cell_10_5" android:animation="@animator/splash_right_1" />
+    <target android:name="cell_11_5" android:animation="@animator/splash_left_4" />
+    <target android:name="cell_12_5" android:animation="@animator/splash_right_1" />
+    <target android:name="cell_13_5" android:animation="@animator/splash_left_4" />
+</animated-vector>

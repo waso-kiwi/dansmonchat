@@ -1,0 +1,33 @@
+# Gradle and Kotlin
+/.gradle/
+/.kotlin/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific configuration
+/local.properties
+
+# IDE
+/.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Signing material stays local
+*.jks
+*.keystore
+*.p12
+*.pk8
+*.pem
+keystore.properties
+signing.properties
+release-signing.properties
+
+# Built artefacts
+*.apk
+*.aab
+*.apks
+*.idsig
+output-metadata.json

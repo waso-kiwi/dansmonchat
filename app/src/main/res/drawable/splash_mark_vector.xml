@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="VectorRaster"
+    android:width="432dp" android:height="432dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="@color/splash_circle"
+        android:pathData="M54,18 A36,36 0,1 1,54 90 A36,36 0,1 1,54 18 Z" />
+    <group android:name="cell_0_0"><path android:fillColor="@color/splash_mark" android:pathData="M26,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_1_0"><path android:fillColor="@color/splash_mark" android:pathData="M30,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_2_0"><path android:fillColor="@color/splash_mark" android:pathData="M34,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_3_0"><path android:fillColor="@color/splash_mark" android:pathData="M38,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_4_0"><path android:fillColor="@color/splash_mark" android:pathData="M42,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_5_0"><path android:fillColor="@color/splash_mark" android:pathData="M46,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_6_0"><path android:fillColor="@color/splash_mark" android:pathData="M50,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_7_0"><path android:fillColor="@color/splash_mark" android:pathData="M54,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_8_0"><path android:fillColor="@color/splash_mark" android:pathData="M58,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_9_0"><path android:fillColor="@color/splash_mark" android:pathData="M62,42 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_0_1"><path android:fillColor="@color/splash_mark" android:pathData="M26,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_1_1"><path android:fillColor="@color/splash_mark" android:pathData="M30,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_2_1"><path android:fillColor="@color/splash_mark" android:pathData="M34,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_3_1"><path android:fillColor="@color/splash_mark" android:pathData="M38,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_4_1"><path android:fillColor="@color/splash_mark" android:pathData="M42,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_5_1"><path android:fillColor="@color/splash_mark" android:pathData="M46,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_6_1"><path android:fillColor="@color/splash_mark" android:pathData="M50,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_7_1"><path android:fillColor="@color/splash_mark" android:pathData="M54,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_8_1"><path android:fillColor="@color/splash_mark" android:pathData="M58,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_9_1"><path android:fillColor="@color/splash_mark" android:pathData="M62,46 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_3_4"><path android:fillColor="@color/splash_mark" android:pathData="M38,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_4_4"><path android:fillColor="@color/splash_mark" android:pathData="M42,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_5_4"><path android:fillColor="@color/splash_mark" android:pathData="M46,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_6_4"><path android:fillColor="@color/splash_mark" android:pathData="M50,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_7_4"><path android:fillColor="@color/splash_mark" android:pathData="M54,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_8_4"><path android:fillColor="@color/splash_mark" android:pathData="M58,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_9_4"><path android:fillColor="@color/splash_mark" android:pathData="M62,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_10_4"><path android:fillColor="@color/splash_mark" android:pathData="M66,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_11_4"><path android:fillColor="@color/splash_mark" android:pathData="M70,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_12_4"><path android:fillColor="@color/splash_mark" android:pathData="M74,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_13_4"><path android:fillColor="@color/splash_mark" android:pathData="M78,58 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_3_5"><path android:fillColor="@color/splash_mark" android:pathData="M38,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_4_5"><path android:fillColor="@color/splash_mark" android:pathData="M42,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_5_5"><path android:fillColor="@color/splash_mark" android:pathData="M46,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_6_5"><path android:fillColor="@color/splash_mark" android:pathData="M50,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_7_5"><path android:fillColor="@color/splash_mark" android:pathData="M54,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_8_5"><path android:fillColor="@color/splash_mark" android:pathData="M58,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_9_5"><path android:fillColor="@color/splash_mark" android:pathData="M62,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_10_5"><path android:fillColor="@color/splash_mark" android:pathData="M66,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_11_5"><path android:fillColor="@color/splash_mark" android:pathData="M70,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_12_5"><path android:fillColor="@color/splash_mark" android:pathData="M74,62 h4 v4 h-4 Z" /></group>
+    <group android:name="cell_13_5"><path android:fillColor="@color/splash_mark" android:pathData="M78,62 h4 v4 h-4 Z" /></group>
+</vector>

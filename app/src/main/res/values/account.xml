@@ -1,0 +1,15 @@
+<resources>
+    <string name="account_title">Compte</string>
+    <string name="account_count_unavailable">Indisponible</string>
+    <string name="account_resume">Reprendre ›</string>
+    <string name="account_latest">Dernière citation lue</string>
+    <string name="account_favourites">Favoris</string>
+    <string name="account_recent">Lectures récentes</string>
+    <string name="account_favourites_empty">Aucun favori. Touchez l’étoile sur une citation pour la retrouver ici.</string>
+    <string name="account_recent_empty">Aucune lecture récente</string>
+    <string name="account_lists_unavailable">Impossible d’ouvrir la liste enregistrée.</string>
+    <string name="account_favourite_failure">Impossible de mettre à jour les favoris.</string>
+    <string name="reading_save_failed">Impossible d’enregistrer les données de lecture.</string>
+    <string name="account_add_favourite">Ajouter aux favoris</string>
+    <string name="account_remove_favourite">Retirer des favoris</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="saved_loading">Chargement des citations…</string>
+    <string name="discussion_loading">Chargement des commentaires…</string>
+    <string name="app_name">DansMonChat</string>
+    <string name="random_feed">Aléatoire</string>
+    <string name="latest_feed">Nouveautés</string>
+    <string name="lookup_to_read">À lire</string>
+    <string name="lookup_title">Recherche</string>
+    <string name="lookup_input">Numéro ou lien DansTonChat</string>
+    <string name="lookup_open">Ouvrir la citation</string>
+    <string name="lookup_invalid">Saisissez un numéro ou un lien vers une citation DansTonChat</string>
+    <string name="lookup_nearby">Citations voisines</string>
+    <string name="lookup_searching">Recherche en cours…</string>
+    <string name="lookup_number_missing">Citation #%1$d introuvable</string>
+    <string name="lookup_link_missing">Citation introuvable</string>
+    <string name="lookup_offline">Citation non enregistrée. Connectez-vous pour la rechercher.</string>
+    <string name="numbered_step_label">%1$s · #%2$d</string>
+    <string name="numbered_step_offline">Connectez-vous pour vérifier la citation voisine.</string>
+    <string name="numbered_step_connection_required">Connexion nécessaire</string>
+    <string name="numbered_step_missing">Aucune citation trouvée dans les numéros voisins.</string>
+    <string name="quote_reference">#%1$d</string>
+    <string name="quote_author">Par %1$s</string>
+    <string name="quote_unknown_author">Auteur inconnu</string>
+    <plurals name="quote_comment_count">
+        <item quantity="one">%d commentaire</item>
+        <item quantity="other">%d commentaires</item>
+    </plurals>
+    <plurals name="quote_turn_count">
+        <item quantity="one">%d réplique</item>
+        <item quantity="other">%d répliques</item>
+    </plurals>
+    <string name="discussion_heading">Commentaires</string>
+    <string name="discussion_unavailable">Discussion non enregistrée.</string>
+    <string name="discussion_empty">Aucun commentaire.</string>
+    <string name="discussion_reply_to">En réponse à %1$s</string>
+    <string name="image_unavailable">Image indisponible.</string>
+    <string name="quote_image">Image de la citation</string>
+    <string name="image_loading">Chargement de l’image…</string>
+    <string name="image_data_saver">Image en attente. L’économiseur de données est actif.</string>
+    <string name="image_load">Charger l’image</string>
+    <string name="image_open">Agrandir l’image</string>
+    <string name="image_read_capture">Texte de la capture</string>
+    <string name="image_hide_capture">Masquer le texte de la capture</string>
+    <string name="back">Retour</string>
+    <string name="previous_quote">Précédente</string>
+    <string name="next_quote">Suivante</string>
+    <string name="open_source">Ouvrir sur DansTonChat</string>
+    <string name="source_unavailable">Impossible d’ouvrir le lien.</string>
+    <string name="quotes_unavailable">Aucune citation enregistrée.</string>
+    <string name="retry">Réessayer</string>
+    <string name="refresh_feed">Actualiser les citations</string>
+    <string name="refresh_latest">Actualiser les nouveautés</string>
+    <string name="more_options">Plus d’options</string>
+    <string name="feed_top">Haut du fil</string>
+    <string name="reading_offline">Hors connexion. Une connexion est nécessaire pour charger les citations.</string>
+    <string name="reading_rate_limited">DansTonChat limite les requêtes. Réessayez dans un moment.</string>
+    <string name="reading_incomplete">DansTonChat a envoyé une réponse incomplète.</string>
+    <string name="reading_service_error">Impossible de charger le contenu pour le moment.</string>
+</resources>

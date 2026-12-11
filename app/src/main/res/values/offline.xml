@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="offline_download">Télécharger pour lire hors connexion</string>
+    <string name="offline_replay">Relire les citations</string>
+    <string name="offline_ready">100 citations prêtes hors connexion</string>
+    <string name="offline_dismiss_ready">Masquer</string>
+    <string name="offline_acknowledgement_failed">Impossible de masquer l’avis de téléchargement terminé.</string>
+    <string name="offline_open_ready">Lire les nouvelles citations</string>
+    <string name="offline_queued">Téléchargement en attente</string>
+    <string name="offline_preparing">Préparation des citations hors connexion</string>
+    <string name="offline_notification_channel">Téléchargements hors connexion</string>
+    <string name="offline_waiting_network">En attente d’une connexion</string>
+    <string name="offline_metered">En attente d’une connexion non facturée</string>
+    <string name="offline_low_space">Espace insuffisant pour préparer les citations. Libérez de l’espace pour continuer.</string>
+    <string name="offline_rate_limited">Le service limite temporairement les requêtes. Vous pourrez réessayer après le délai.</string>
+    <string name="offline_rate_limit_waiting">Le service limite temporairement les requêtes. La préparation reprendra automatiquement.</string>
+    <string name="offline_interrupted">La préparation a été interrompue.</string>
+    <string name="offline_failed">La préparation a échoué.</string>
+    <string name="offline_progress">%1$d / 100 citations prêtes</string>
+    <string name="offline_metered_action">Utiliser une connexion facturée</string>
+    <string name="offline_connection_options">Options de connexion</string>
+    <string name="offline_metered_title">Utiliser une connexion facturée ?</string>
+    <string name="offline_metered_confirmation">Les 100 citations seront téléchargées sur une connexion qui peut vous coûter de l’argent. Cette autorisation concerne uniquement ce téléchargement.</string>
+    <string name="offline_manage_storage">Gérer les données</string>
+    <string name="offline_retry">Réessayer</string>
+    <string name="offline_open_partial">Lire les citations déjà préparées</string>
+    <string name="offline_network_retry">Connexion indisponible. Réessayez une fois connecté.</string>
+    <string name="offline_socket_retry_waiting">La connexion au service a été interrompue. Nouvel essai automatique.</string>
+    <string name="offline_data_saver">L’économiseur de données bloque le téléchargement. Réessayez sur une connexion non facturée.</string>
+    <string name="offline_wait_unmetered">Attendre une connexion non facturée</string>
+    <string name="offline_reading">Lecture hors connexion</string>
+    <string name="offline_title_accessibility">Aléatoire · hors connexion</string>
+    <string name="offline_replay_date">100 citations du %1$s</string>
+    <string name="offline_end">Fin des citations téléchargées</string>
+</resources>

@@ -1,0 +1,46 @@
+<resources>
+    <string name="data_title">Gérer les données</string>
+    <string name="about_title">À propos</string>
+    <string name="data_none">Aucun téléchargement</string>
+    <string name="data_delete_downloads">Supprimer les téléchargements</string>
+    <string name="data_cache">Cache temporaire · %1$s</string>
+    <string name="data_clear">Effacer les lectures récentes</string>
+    <string name="data_reset">Réinitialiser DansMonChat</string>
+    <string name="data_confirm_clear">Effacer</string>
+    <string name="data_confirm_reset">Réinitialiser</string>
+    <string name="data_clear_message">Les lectures récentes et le raccourci vers la dernière citation seront effacés.</string>
+    <string name="data_reset_message">Le cache, les téléchargements, les favoris, les lectures récentes, la position et les préférences seront effacés. L’application reviendra au fil initial.</string>
+    <string name="data_usage_failed">Impossible de mesurer le cache.</string>
+    <string name="data_action_failed">L’opération a échoué. Réessayez.</string>
+    <string name="data_cache_cleanup_failed">Certaines images du cache restent à supprimer.</string>
+    <string name="data_reclaimable_failed">Impossible de mesurer l’espace libérable.</string>
+    <string name="data_loading">Mesure du cache…</string>
+    <string name="data_working">Opération en cours…</string>
+    <string name="data_cancel">Annuler</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_credit">Lecteur non officiel. Les citations et les discussions proviennent de DansTonChat.</string>
+    <string name="about_luciole">Luciole est une police de Laurent Bourcellier et Jonathan Perez, sous licence CC BY 4.0. JetBrains Mono est une police de JetBrains, sous licence SIL Open Font License 1.1.</string>
+    <string name="about_material_icons">Certaines icônes sont adaptées des Material Icons de Google, sous licence Apache 2.0.</string>
+    <string name="about_site">Site officiel de DansTonChat</string>
+    <string name="about_publisher">À propos de DansTonChat</string>
+    <string name="about_terms">Conditions d’utilisation</string>
+    <string name="about_no_browser">Impossible d’ouvrir le lien dans le navigateur.</string>
+    <string name="data_download_ready">Citations hors connexion · %1$s</string>
+    <string name="data_download_pending">En préparation · %1$d / %2$d · %3$s</string>
+    <string name="data_download_replacement">Remplacement en cours · %1$d / %2$d · %3$s</string>
+    <string name="data_download_delete_message">Les citations hors connexion et le téléchargement en cours seront supprimés. L’historique et les favoris seront conservés.</string>
+    <string name="data_offline">Hors connexion</string>
+    <string name="data_ready_heading">100 citations prêtes</string>
+    <string name="data_preparing_heading">Préparation en cours</string>
+    <string name="data_total">Total · %1$s</string>
+    <string name="data_remove">Supprimer</string>
+    <string name="about_source">DansTonChat</string>
+    <string name="data_unit_bytes">%1$s o</string>
+    <string name="data_unit_kilo">%1$s ko</string>
+    <string name="data_unit_mega">%1$s Mo</string>
+    <string name="data_unit_giga">%1$s Go</string>
+    <plurals name="data_citations">
+        <item quantity="one">%d citation</item>
+        <item quantity="other">%d citations</item>
+    </plurals>
+</resources>

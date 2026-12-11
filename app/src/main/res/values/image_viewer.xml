@@ -1,0 +1,6 @@
+<resources>
+    <string name="image_viewer_back">Retour</string>
+    <string name="image_viewer_zoom_out">Dézoomer</string>
+    <string name="image_viewer_zoom_in">Zoomer</string>
+    <string name="image_viewer_reset">Réinitialiser le zoom</string>
+</resources>

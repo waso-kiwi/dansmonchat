@@ -1,0 +1,19 @@
+<resources>
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_theme">Thème</string>
+    <string name="settings_size">Taille du texte</string>
+    <string name="settings_spacing">Interligne</string>
+    <string name="settings_system">Système</string>
+    <string name="settings_light">Clair</string>
+    <string name="settings_dark">Sombre</string>
+    <string name="settings_large">Grande</string>
+    <string name="settings_extra_large">Très grande</string>
+    <string name="settings_standard">Standard</string>
+    <string name="settings_relaxed">Aéré</string>
+    <string name="settings_preview">Aperçu</string>
+    <string name="settings_sample">Léa Il reste une place ?\nJo Côté fenêtre.\nLéa Parfait, j’arrive !</string>
+    <string name="settings_reading">Lecture</string>
+    <string name="settings_data_app">Données et application</string>
+    <string name="settings_preview_author">Camille</string>
+    <string name="settings_preview_comment">Une place avec vue, ça ne se refuse pas.</string>
+</resources>

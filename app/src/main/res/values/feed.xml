@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feed_initial_progress">Chargement des citations…</string>
+    <string name="feed_refresh_progress">Actualisation…</string>
+    <string name="feed_append_progress">Chargement de la suite…</string>
+    <string name="feed_initial_failed">Chargement impossible</string>
+    <string name="feed_no_connection">Pas de connexion</string>
+    <string name="feed_initial_offline">Connectez-vous pour charger les citations.</string>
+    <string name="feed_empty_guidance">Actualisez le fil pour charger des citations.</string>
+    <string name="feed_refresh_failed">Actualisation impossible</string>
+    <string name="feed_refresh_offline">Pas de connexion. Les citations affichées restent lisibles.</string>
+    <string name="feed_append_failed">La suite n’a pas pu être chargée.</string>
+    <string name="feed_append_offline">Les pages déjà chargées restent lisibles. Connectez-vous pour charger la suite.</string>
+</resources>
